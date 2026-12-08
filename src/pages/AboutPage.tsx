@@ -12,6 +12,8 @@ import veerana from "/about/veerana.5facec7a.png";
 import gulnaz from "/about/gulnaz.png";
 import lakshmi from "/about/lakshmi.png";
 import madhu from "/about/madhu.png";
+import sharath from "/about/sharath.jpg";
+import ramprasad from "/about/ramprasad.jpg";
 import mission from "/about/School 09.jpg";
 import welcome from "/about/School 06.jpg";
 
@@ -42,6 +44,16 @@ const boardMembers = [
     imgPath: bharath,
     desig: "Member of Devi Education Society",
   },
+  {
+    name: "Mr. H V Sharath",
+    imgPath: sharath,
+    desig: "Member of Devi Education Society",
+  },
+  {
+    name: "Mr. Ramprasad M",
+    imgPath: ramprasad,
+    desig: "Member of Devi Education Society",
+  },
 ];
 const boardMembersVision = [
   {
@@ -68,7 +80,7 @@ const boardMembersVision = [
     name: "Smt. Vasanthamma K.",
     imgPath: vasantama,
     scale: 1.6,
-    desig: `Head Mistress 
+    desig: `Director-cum-Advisor
 Msc, B.ED`,
     quote:
       "Knowledge is power. Information is liberating. Education is the premise of progress,in every society, in every family.",

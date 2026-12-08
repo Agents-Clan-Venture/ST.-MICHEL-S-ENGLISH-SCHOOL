@@ -1,5 +1,5 @@
 import React from "react";
-import assistantHeadmaster from "/Home/ahm1.jpg"; // Update this path to your actual image
+import director from "/Home/director.jpg";
 import ahm2 from "/Home/ahm2.jpg"
 
 const AssistantHeadmasterViews: React.FC = () => {
@@ -12,44 +12,20 @@ const AssistantHeadmasterViews: React.FC = () => {
           <div className="animate-slide-up">
             <div className="lg:pr-8">
               <h2 className="text-3xl md:text-4xl font-bold mb-6">
-                Assistant Headmaster Views
+                Director-cum-Advisor's Message
               </h2>
 
               <div className="mb-6 md:text-base text-sm font-semibold text-gray-700 space-y-4">
-                <p>
-                  As Assistant Headmaster of St. Michel's English School, I am
-                  pleased to provide an insightful review of our institution for
-                  inclusion in our prospectus. At St. Michel's English School, we
-                  are dedicated to fostering academic excellence, holistic
-                  development, and a nurturing environment for our students.
-                </p>
-                <p>
-                  Our school prides itself on maintaining high academic
-                  standards. We offer a comprehensive curriculum that is
-                  designed to challenge and inspire students at every level. Our
-                  team of experienced educators is committed to providing
-                  engaging lessons, personalized support, and opportunities for
-                  academic enrichment. Through innovative teaching methods
-                  and state-of-the-art facilities, we empower our students to
-                  excel academically and reach their full potential.
-                </p>
-                <p>
-                  At St. Michel's English School, we understand the importance of
-                  nurturing the whole child. In addition to academic pursuits, we
-                  offer a wide range of extracurricular activities, including sports,
-                  arts, music, and community service. These activities are
-                  designed to cultivate leadership skills, creativity, teamwork, and
-                  a sense of social responsibility. We believe that a well-rounded
-                  education is essential for preparing students to succeed in an
-                  ever-changing world.
-                </p>
+                <p>St. Michel's English School, established in 1981, is committed to providing quality education along with discipline, moral values and all-round development.</p>
+                <p>Our vision is to nurture every child's talents, build confidence, encourage creativity and prepare students to face future challenges. We believe in creating responsible, knowledgeable and successful individuals.</p>
+                <p>With the dedication of our teachers and the support of parents, we look forward to achieving greater heights.</p>
+                <p className="italic text-primary-700">"Educating Minds, Building Character, Shaping Futures."</p>
               </div>
 
               <div className="flex items-center mb-8">
                 <div>
-                  <h4 className="font-semibold text-lg">SRI MADHU KUMAR B V</h4>
-                  <p className="text-gray-600">B.A., B.ED (English)</p>
-                  <p className="text-gray-600">Assistant Headmaster</p>
+                  <h4 className="font-semibold text-lg">MRS. VASANTHAMMA K</h4>
+                  <p className="text-gray-600">Director-cum-Advisor, St. Michel's English School</p>
                 </div>
               </div>
             </div>
@@ -59,8 +35,8 @@ const AssistantHeadmasterViews: React.FC = () => {
           <div className="animate-slide-up" style={{ animationDelay: "0.2s" }}>
             <div className="relative max-w-md mx-auto">
               <img loading="lazy" decoding="async"
-                src={assistantHeadmaster}
-                alt="Assistant Headmaster of St. Michel's"
+                src={director}
+                alt="Director-cum-Advisor of St. Michel's"
                 className="rounded-lg shadow-xl w-full h-auto object-cover"
               />
             </div>

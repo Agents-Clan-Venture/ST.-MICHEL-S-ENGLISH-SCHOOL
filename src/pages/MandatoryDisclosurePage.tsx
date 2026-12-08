@@ -5,6 +5,7 @@ import { FileText } from "lucide-react";
 type Row = {
   info: string;
   detail?: string;
+  format?: "facilities";
   doc?: string; // path to PDF in /disclosure
   link?: string; // internal route
 };
@@ -23,7 +24,7 @@ const generalInfo: Row[] = [
   },
   {
     info: "Principal Name & Qualification",
-    detail: "Mrs. Vasanthamma K, M.Sc., B.ED",
+    detail: "Mr. Madhu Kumar B V, B.A., B.Ed",
   },
   { info: "School E-mail Id", detail: "st.michelsenglishschool@gmail.com" },
   { info: "School Website", detail: "www.stmichelsschool.org" },
@@ -39,7 +40,7 @@ const documents: Row[] = [
     detail: "Applied (Application No. Aff2627-00138-KY)",
   },
   {
-    info: "Copies of Trust Deed",
+    info: "Copies of Society Deed",
     doc: "/disclosure/society-trust-deed.pdf",
   },
   {
@@ -94,26 +95,33 @@ const academics: Row[] = [
 ];
 
 const staff: Row[] = [
-  { info: "Principal / Headmistress", detail: "Mrs. Vasanthamma K, M.Sc., B.ED" },
+  { info: "Principal", detail: "Mr. Madhu Kumar B V, B.A., B.Ed" },
   { info: "Total No. of Teachers (PGT / TGT / PRT)", detail: "37" },
   { info: "Teachers Section Ratio", detail: "2:1" },
 ];
 
 const infrastructure: Row[] = [
   { info: "Total Campus Area of The School (In Square Mtr)", detail: "6276.74 Sq Mt" },
+  { info: "Total Number of Rooms in The School Building", detail: "37" },
+  { info: "Total Play Ground Area (In Square Mtr)", detail: "1461.1 Sq Mt" },
+  { info: "School Infrastructure List with Size", doc: "/disclosure/school-infrastructure.pdf" },
   {
     info: "No. and Size of The Class Rooms (In Sq Mtr)",
+    format: "facilities",
     detail:
-      "Running Classrooms|19|41.8 Sq Mt\nVacant Classrooms|2|41.8 Sq Mt",
+      "Ground Floor Classrooms|5|47.58 Sq Mt\nFirst Floor Classrooms|9|47.58 Sq Mt\nSecond Floor Classrooms|6|47.58 Sq Mt",
   },
   {
     info: "No. and Size of Laboratories Including Computer Labs (In Sq Mtr)",
+    format: "facilities",
     detail:
-      "Composite Lab|2|41.8 Sq Mt\nComputer Lab|1|83.61 Sq Mt\nMathematics Lab|1|41.8 Sq Mt\nScience Lab|1|83.61 Sq Mt\nLibrary|1|129.22 Sq Mt",
+      "Library|1|129.22 Sq Mt\nScience Lab|1|83.6 Sq Mt\nComputer Lab|1|83.6 Sq Mt\nSkill Lab|2|47.58 Sq Mt\nMaths Lab|1|62.71 Sq Mt\nAV Room|1|47.58 Sq Mt",
   },
   { info: "Internet Facility (Y/N)", detail: "Yes" },
   { info: "No. of Girls Toilets", detail: "18" },
   { info: "No. of Boys Toilets", detail: "21" },
+  { info: "Accessible Toilets Male", detail: "1" },
+  { info: "Accessible Toilets Female", detail: "1" },
 ];
 
 const DocLink: React.FC<{ row: Row }> = ({ row }) => {
@@ -174,7 +182,7 @@ const DisclosureTable: React.FC<{
               <td className="px-4 py-4 text-gray-800 align-top">{row.info}</td>
               <td className="px-4 py-4 align-top">
                 {showDetail && !row.doc ? (
-                  row.detail?.includes("|") ? (
+                  row.format === "facilities" && row.detail ? (
                     <table className="w-full text-sm border border-gray-200 rounded overflow-hidden">
                       <thead>
                         <tr className="bg-gray-100 text-gray-600 uppercase text-xs tracking-wide">
@@ -255,8 +263,8 @@ const MandatoryDisclosurePage: React.FC = () => {
                       "Mysore Road, Kanakapura - 562 117, Bengaluru South District, Karnataka",
                     ],
                     [
-                      "Principal / Headmistress",
-                      "Mrs. Vasanthamma K, M.Sc., B.ED",
+                      "Principal",
+                      "Mr. Madhu Kumar B V, B.A., B.Ed",
                     ],
                     ["School Mail ID", "st.michelsenglishschool@gmail.com"],
                     [

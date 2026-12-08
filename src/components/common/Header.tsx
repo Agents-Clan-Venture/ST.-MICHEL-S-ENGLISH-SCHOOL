@@ -39,6 +39,12 @@ const navItems: NavItem[] = [
   {
     label: "Mandatory Public Disclosure",
     path: "/mandatory-public-disclosure",
+    children: [
+      { label: "Academic Calendar", path: "/disclosure/annual-academic-calendar.pdf" },
+      { label: "School Infrastructure", path: "/disclosure/school-infrastructure.pdf" },
+      { label: "School Management Committee (SMC)", path: "/disclosure/smc-list.pdf" },
+      // ponytail: add "17 Points Affidavit" here once the PDF arrives
+    ],
   },
 ];
 
@@ -152,6 +158,7 @@ const Header: React.FC<HeaderProps> = ({ isScrolled }) => {
                       <NavLink
                         key={child.label}
                         to={child.path}
+                        {...(child.path.endsWith(".pdf") && { reloadDocument: true, target: "_blank", rel: "noopener noreferrer" })}
                         className={`block px-4 py-2 text-sm ${
                           location.pathname + location.hash === child.path
                             ? "bg-gray-50 text-accent"
@@ -237,6 +244,7 @@ const Header: React.FC<HeaderProps> = ({ isScrolled }) => {
                       <NavLink
                         key={child.label}
                         to={child.path}
+                        {...(child.path.endsWith(".pdf") && { reloadDocument: true, target: "_blank", rel: "noopener noreferrer" })}
                         className={`block py-2 text-sm ${
                           location.pathname + location.hash === child.path
                             ? "text-accent"
