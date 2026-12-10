@@ -48,10 +48,6 @@ const documents: Row[] = [
     doc: "/disclosure/society-renewal-certificate.pdf",
   },
   {
-    info: "Copy of No Objection Certificate (NOC) Issued, by The State Govt. /UT",
-    detail: "To be uploaded",
-  },
-  {
     info: "Copy of Recognition Certificate",
     doc: "/disclosure/recognition-certificate.pdf",
   },
@@ -81,10 +77,6 @@ const academics: Row[] = [
     doc: "/disclosure/annual-academic-calendar.pdf",
   },
   {
-    info: "List of School Management Committee (SMC)",
-    doc: "/disclosure/smc-list.pdf",
-  },
-  {
     info: "List of Parents Teachers Association (PTA) Members",
     doc: "/disclosure/pta-members-list.pdf",
   },
@@ -96,7 +88,7 @@ const academics: Row[] = [
 
 const staff: Row[] = [
   { info: "Principal", detail: "Mr. Madhu Kumar B V, B.A., B.Ed" },
-  { info: "Total No. of Teachers (PGT / TGT / PRT)", detail: "37" },
+  { info: "Total No. of Teachers (TGT)", detail: "40" },
   { info: "Teachers Section Ratio", detail: "2:1" },
 ];
 
@@ -104,7 +96,6 @@ const infrastructure: Row[] = [
   { info: "Total Campus Area of The School (In Square Mtr)", detail: "6276.74 Sq Mt" },
   { info: "Total Number of Rooms in The School Building", detail: "37" },
   { info: "Total Play Ground Area (In Square Mtr)", detail: "1461.1 Sq Mt" },
-  { info: "School Infrastructure List with Size", doc: "/disclosure/school-infrastructure.pdf" },
   {
     info: "No. and Size of The Class Rooms (In Sq Mtr)",
     format: "facilities",
@@ -122,6 +113,13 @@ const infrastructure: Row[] = [
   { info: "No. of Boys Toilets", detail: "21" },
   { info: "Accessible Toilets Male", detail: "1" },
   { info: "Accessible Toilets Female", detail: "1" },
+];
+
+const infraDocuments: Row[] = [
+  { info: "Annual Academic Calendar", doc: "/disclosure/annual-academic-calendar.pdf" },
+  { info: "School Infrastructure Details", doc: "/disclosure/school-infrastructure.pdf" },
+  { info: "School Management Committee (SMC)", doc: "/disclosure/smc-list.pdf" },
+  { info: "17 Points Affidavit", doc: "/disclosure/17-points-affidavit.pdf" },
 ];
 
 const DocLink: React.FC<{ row: Row }> = ({ row }) => {
@@ -321,6 +319,12 @@ const MandatoryDisclosurePage: React.FC = () => {
             col3="Details"
             rows={infrastructure}
             showDetail
+          />
+          <DisclosureTable
+            title="Infrastructure Documents"
+            col2="Documents / Information"
+            col3="Uploaded Document"
+            rows={infraDocuments}
           />
         </div>
       </section>

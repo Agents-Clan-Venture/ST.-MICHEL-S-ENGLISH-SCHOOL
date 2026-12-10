@@ -43,7 +43,7 @@ const navItems: NavItem[] = [
       { label: "Academic Calendar", path: "/disclosure/annual-academic-calendar.pdf" },
       { label: "School Infrastructure", path: "/disclosure/school-infrastructure.pdf" },
       { label: "School Management Committee (SMC)", path: "/disclosure/smc-list.pdf" },
-      // ponytail: add "17 Points Affidavit" here once the PDF arrives
+      { label: "17 Points Affidavit", path: "/disclosure/17-points-affidavit.pdf" },
     ],
   },
 ];

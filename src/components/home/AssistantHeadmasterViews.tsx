@@ -53,7 +53,7 @@ const AssistantHeadmasterViews: React.FC = () => {
             <div className="relative max-w-md mx-auto">
               <img loading="lazy" decoding="async"
                 src={ahm2}
-                alt="Assistant Headmaster of St. Michel's"
+                alt="Vice Principal of St. Michel's"
                 className="rounded-lg shadow-xl w-full h-auto object-cover"
               />
              
@@ -64,12 +64,12 @@ const AssistantHeadmasterViews: React.FC = () => {
           <div className="animate-slide-up" style={{ animationDelay: "0.2s" }}>
             <div className="lg:pl-8">
               <h2 className="text-3xl md:text-4xl font-bold mb-6">
-                Assistant Headmistress Views
+                Vice Principal's Message
               </h2>
 
               <div className="mb-6 md:text-base text-sm font-semibold text-gray-700 space-y-4">
                 <p>
-                  As a Assistant Headmistress of St. Michel's English School, I am
+                  As the Vice Principal of St. Michel's English School, I am
                   honored to share my perspective on our institution on our institution.
                   At our schoool, we prioritize student growth and well-being above
                   all else.
@@ -94,7 +94,7 @@ const AssistantHeadmasterViews: React.FC = () => {
                 <div>
                   <h4 className="font-semibold text-lg">SMT GEETHA S M</h4>
                   <p className="text-gray-600">M.A., M.ED (Kannada)</p>
-                  <p className="text-gray-600">Assistant Headmistress</p>
+                  <p className="text-gray-600">Vice Principal</p>
                 </div>
               </div>
             </div>
