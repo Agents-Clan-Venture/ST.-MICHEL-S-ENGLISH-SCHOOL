@@ -80,10 +80,6 @@ const academics: Row[] = [
     info: "List of Parents Teachers Association (PTA) Members",
     doc: "/disclosure/pta-members-list.pdf",
   },
-  {
-    info: "Last Three-Year Result of The Board Examination as per Applicability",
-    detail: "Not Applicable (awaiting first CBSE affiliation)",
-  },
 ];
 
 const staff: Row[] = [
