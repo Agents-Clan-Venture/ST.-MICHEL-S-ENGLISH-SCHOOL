@@ -35,7 +35,6 @@ const navItems: NavItem[] = [
   { label: "Rules & Regulations", path: "/rules&reg" },
   { label: "Gallery", path: "/gallery" },
   { label: "News & Events", path: "/news-events" },
-  { label: "Contact", path: "/contact" },
   {
     label: "School Information",
     path: "/mandatory-public-disclosure#school-information",
@@ -50,6 +49,7 @@ const navItems: NavItem[] = [
     label: "Mandatory Public Disclosure",
     path: "/mandatory-public-disclosure",
   },
+  { label: "Contact", path: "/contact" },
 ];
 
 const isItemActive = (item: NavItem, isActive: boolean, current: string) => {
