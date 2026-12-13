@@ -37,8 +37,8 @@ const navItems: NavItem[] = [
   { label: "News & Events", path: "/news-events" },
   { label: "Contact", path: "/contact" },
   {
-    label: "Mandatory Public Disclosure",
-    path: "/mandatory-public-disclosure",
+    label: "School Information",
+    path: "/mandatory-public-disclosure#school-information",
     children: [
       { label: "Academic Calendar", path: "/disclosure/annual-academic-calendar.pdf" },
       { label: "School Infrastructure", path: "/disclosure/school-infrastructure.pdf" },
@@ -46,7 +46,16 @@ const navItems: NavItem[] = [
       { label: "17 Points Affidavit", path: "/disclosure/17-points-affidavit.pdf" },
     ],
   },
+  {
+    label: "Mandatory Public Disclosure",
+    path: "/mandatory-public-disclosure",
+  },
 ];
+
+const isItemActive = (item: NavItem, isActive: boolean, current: string) => {
+  if (item.path.includes("#")) return current === item.path;
+  return isActive && !navItems.some((o) => o.path.includes("#") && current === o.path);
+};
 
 const Header: React.FC<HeaderProps> = ({ isScrolled }) => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -121,7 +130,7 @@ const Header: React.FC<HeaderProps> = ({ isScrolled }) => {
           </div>
         </Link>
 
-        <nav className="hidden xl:flex flex-1 items-center justify-evenly ml-4">
+        <nav className="hidden min-[1440px]:flex flex-1 items-center justify-evenly ml-4">
           {navItems.map((item) => (
             <div
               key={item.label}
@@ -133,7 +142,7 @@ const Header: React.FC<HeaderProps> = ({ isScrolled }) => {
                 to={item.path}
                 className={({ isActive }) =>
                   `text-sm 2xl:text-base font-medium whitespace-nowrap transition-colors duration-300 flex items-center ${
-                    isActive
+                    isItemActive(item, isActive, location.pathname + location.hash)
                       ? "text-accent"
                       : isScrolled
                       ? "text-gray-800 hover:text-accent"
@@ -178,7 +187,7 @@ const Header: React.FC<HeaderProps> = ({ isScrolled }) => {
         </div>
 
         <button
-          className={`xl:hidden ${
+          className={`min-[1440px]:hidden ${
             isScrolled ? "text-gray-800" : "text-white"
           } hover:text-accent focus:outline-none`}
           onClick={toggleMobileMenu}
@@ -189,7 +198,7 @@ const Header: React.FC<HeaderProps> = ({ isScrolled }) => {
       </div>
 
       <div
-        className={`xl:hidden fixed inset-0 bg-white z-40 transition-transform duration-300 transform ${
+        className={`min-[1440px]:hidden fixed inset-0 bg-white z-40 transition-transform duration-300 transform ${
           mobileMenuOpen ? "translate-x-0" : "translate-x-full"
         }`}
       >

@@ -84,7 +84,7 @@ const academics: Row[] = [
 
 const staff: Row[] = [
   { info: "Principal", detail: "Mr. Madhu Kumar B V, B.A., B.Ed" },
-  { info: "Total No. of Teachers (TGT)", detail: "40" },
+  { info: "Total No. of Teachers (TGT / PRT / PT / NTT)", detail: "40" },
   { info: "Teachers Section Ratio", detail: "2:1" },
 ];
 
@@ -152,8 +152,9 @@ const DisclosureTable: React.FC<{
   col3: string;
   rows: Row[];
   showDetail?: boolean;
-}> = ({ title, col2, col3, rows, showDetail }) => (
-  <div className="mb-14">
+  id?: string;
+}> = ({ title, col2, col3, rows, showDetail, id }) => (
+  <div id={id} className="mb-14 scroll-mt-28">
     <h2 className="text-2xl md:text-3xl font-bold text-primary-900 mb-6 uppercase tracking-wide">
       {title}
     </h2>
@@ -317,7 +318,8 @@ const MandatoryDisclosurePage: React.FC = () => {
             showDetail
           />
           <DisclosureTable
-            title="Infrastructure Documents"
+            id="school-information"
+            title="School Information"
             col2="Documents / Information"
             col3="Uploaded Document"
             rows={infraDocuments}
